@@ -1,0 +1,7 @@
+# Local dry-run output
+out/
+/output/
+
+# Python
+__pycache__/
+*.py[cod]
